@@ -14,7 +14,7 @@ description: 剧本转导演视听语言分镜——PROACTIVELY activate for: (1
 |---|---|---|---|
 | 1 | 剧本解析标准化 | `references/stage1-parse.md` | 场景 JSON（声明式） |
 | 2 | 场景拆解 breakdown | `references/stage2-breakdown.md` | 元素表（声明式） |
-| 3 | 按 beat 设计 coverage | `references/stage3-coverage.md` | master+coverage 表（协商式） |
+| 3 | 按 beat 设计 coverage | `references/stage3-coverage.md` | beats + coverage 两表（协商式） |
 | 4 | 轴线与走位校验 | `references/stage4-axis.md` | 轴线标注（协商式） |
 | 5 | 输出 shot list（11 列） | `references/stage5-shotlist.md` | shot list CSV（声明式） |
 | 6 | 排序调度 | `references/stage6-schedule.md` | 拍摄序表（协商式） |
