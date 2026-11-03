@@ -17,7 +17,7 @@ gh "screenplay breakdown schedule stripboard" 0 命中，npm/pypi 同词 0 相�
 |---|---|---|---|
 | breakdown.csv | CSV，一行一元素 | scene_id、element_type（上方 14 类之一）、element_name、备注 | 关键词表打标 + 逐场复核 |
 
-契约注记：字段内容不含逗号（元素名含逗号时改用顿号），保证下方 `awk -F,` 判据成立。
+契约注记：**首行为表头**（判据按 `NR>1` 跳过首行，无表头行则首条数据被误跳过）；字段内容不含逗号（元素名含逗号时改用顿号），保证下方 `awk -F,` 判据成立。
 
 ## 验收
 
