@@ -18,7 +18,7 @@ description: 剧本转导演视听语言分镜——PROACTIVELY activate for: (1
 | 4 | 轴线与走位校验 | `references/stage4-axis.md` | 轴线标注（协商式） |
 | 5 | 输出 shot list（11 列） | `references/stage5-shotlist.md` | shot list CSV（声明式） |
 | 6 | 排序调度 | `references/stage6-schedule.md` | shooting-order.csv（拍摄序，协商式） |
-| 7 | 分镜多模态工单（可选） | `references/stage7-workorder.md` | 提示词工单（声明式） |
+| 7 | 分镜多模态工单（可选） | `references/stage7-workorder.md` | workorder.csv（工单，声明式） |
 
 ## 硬规则
 
