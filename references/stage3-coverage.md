@@ -13,7 +13,7 @@
 | 产物 | 格式 | 必填字段 | 生成者 |
 |---|---|---|---|
 | beats.csv | CSV，一行一拍，首行为表头 | scene_id、beat_id（全场唯一，如 1-1）、转折描述（谁的意图变了，非空） | 执行者按「意图变化」切分 + 导演二审歧义场 |
-| coverage.csv | CSV，一行一 setup，首行为表头 | scene_id、beat_id（COVERAGE 必填对应 beat；MASTER/INSERT 为场级镜头，填 `-`）、shot_type（MASTER/COVERAGE/INSERT）、景别（EST/WS/MS/CU/OTS 等）、镜头运动（固定/推/拉/摇/移/跟）、时长秒（正数）、依据 | 执行者按规则生成 + 导演确认 |
+| coverage.csv | CSV，一行一 setup，首行为表头 | scene_id、beat_id（COVERAGE 必填对应 beat；MASTER/INSERT 为场级镜头，填 `-`）、shot_type（MASTER/COVERAGE/INSERT）、景别（七级词表 EST/WS/MW/MS/MCU/CU/ECU；OTS/POV 属「角度」，词表见阶段 5 第 4 列）、镜头运动（固定/推/拉/摇/移/跟）、时长秒（正数，**银幕时长**——与阶段 5 第 10 列装机分钟不同量纲，不可换算）、依据 | 执行者按规则生成 + 导演确认 |
 
 契约注记：字段内容不含逗号（含则改用顿号），保证 `awk -F,` 判据成立；两文件首行均为表头（该约定同时规避 awk `NR==FNR` 在首文件为 0 字节时的读串文件陷阱——表头保证文件至少 1 行）。
 
